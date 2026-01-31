@@ -13,12 +13,12 @@ export default function About() {
 
   const filter = useTransform(
     scrollYProgress,
-    [0, 0.3, 0.7, 1],
-    ["blur(2px)", "blur(0px)", "blur(0px)", "blur(2px)"]
+    [0, 0.25, 0.75, 1],
+    ["blur(1px)", "blur(0px)", "blur(0px)", "blur(1px)"]
   );
-  const opacity = useTransform(scrollYProgress, [0, 0.2, 0.8, 1], [0.3, 1, 1, 0.3]);
-  const scale = useTransform(scrollYProgress, [0, 0.2, 0.8, 1], [0.95, 1, 1, 0.95]);
-  const y = useTransform(scrollYProgress, [0, 0.2, 0.8, 1], [30, 0, 0, -30]);
+  const opacity = useTransform(scrollYProgress, [0, 0.25, 0.75, 1], [0.7, 1, 1, 0.7]);
+  const scale = useTransform(scrollYProgress, [0, 0.25, 0.75, 1], [0.98, 1, 1, 0.98]);
+  const y = useTransform(scrollYProgress, [0, 0.25, 0.75, 1], [15, 0, 0, -15]);
 
   return (
     <section ref={sectionRef} id="about" className="py-8 md:py-12 px-4">
